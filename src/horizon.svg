@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="fade">
+      <stop stop-color="#9d77ff" stop-opacity=".65"/>
+      <stop offset=".32" stop-color="#805af4" stop-opacity="0"/>
+      <stop offset=".52" stop-color="#805af4" stop-opacity=".06"/>
+      <stop offset=".85" stop-color="#805af4" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#b894ff" stop-opacity=".8"/>
+    </linearGradient>
+    <path id="flow" d="M-20 597C255 729 265 872 655 764S1150 858 1470 550"/>
+    <g id="strand">
+      <use href="#flow"/>
+      <use href="#flow" transform="translate(0 7)"/>
+      <use href="#flow" transform="translate(0 14)"/>
+      <use href="#flow" transform="translate(0 21)"/>
+    </g>
+  </defs>
+  <g stroke="url(#fade)" fill="none" stroke-width=".85">
+    <use href="#strand"/>
+    <use href="#strand" transform="translate(0 79) scale(1 .918)"/>
+    <use href="#strand" transform="translate(0 156) scale(1 .838)"/>
+    <use href="#strand" transform="translate(0 231) scale(1 .76)"/>
+    <use href="#strand" transform="translate(0 304) scale(1 .684)"/>
+    <use href="#strand" transform="translate(0 375) scale(1 .61)"/>
+    <use href="#strand" transform="translate(0 444) scale(1 .538)"/>
+  </g>
+</svg>
